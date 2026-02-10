@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Deep Learning
+*.pth
+*.onnx
+checkpoint_*/
+
+# Dataset (Huge folders)
+LEVIR CD/
+data/
+raw_data/
+
+# IDEs
+.vscode/
+.idea/
